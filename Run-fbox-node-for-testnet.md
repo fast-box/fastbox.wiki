@@ -1,0 +1,1 @@
+Run fbox node for testnet.
